@@ -1,0 +1,8 @@
+1. Which market generates highest revenue?
+- APAC generates the most revenue with around 3.6M, around 28.3% of total sales. EU is second with 2.9M in revenue and around 23% of total sales
+
+2. Which categories are least profitable?
+- Office Supplies category has the least average profit (16.6), compared to the Furniture category at 29.0 and Technology at 65.5. In total profit, Furniture is the lowest at 287k despite having 4.1M in sales. Technology is the strongest category in both measures. 
+
+3. Which shipping mode is most commonly used?
+- the Standard class is used the most at 30k times used. Second Class ship mode comes at second with 10.3k times used, First Class ship mode comes in third with 7.5k times used and the Same Day ship mode comes in last with 2.5k times used. This could be because the average shipping cost of the Standard Class is the lowest with 19.96. the other modes range from 30 - 43. 
